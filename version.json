@@ -1,0 +1,54 @@
+{
+  "qb": {
+    "dumpster": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-30",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "Initial release."
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "qbox": {
+    "dumpster": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-30",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "Initial release."
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "esx": {
+    "dumpster": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-30",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "Initial release."
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "standalone": {
+    "dumpster": {
+      "version": "1.0.0",
+      "releaseDate": "2026-10-30",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "Initial release."
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  }
+}
