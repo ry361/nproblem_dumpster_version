@@ -6,7 +6,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Initial release."
+        { "text": "Initial release." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -19,7 +19,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Initial release."
+        { "text": "Initial release." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -32,7 +32,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Initial release."
+        { "text": "Initial release." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -45,7 +45,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "Initial release."
+        { "text": "Initial release." }
       ],
       "missingFeatures": [],
       "removed": []
